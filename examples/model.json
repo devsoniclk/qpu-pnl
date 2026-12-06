@@ -1,0 +1,20 @@
+{
+  "_note": "PLACEHOLDER figures for illustration only. Replace with your own costs, prices and operating data.",
+  "currency": "USD",
+  "calibration_hours_per_day": 3,
+  "maintenance_pct": 0.05,
+  "unplanned_pct": 0.03,
+  "utilisation": 0.55,
+  "capex": [
+    {"name": "quantum processor and packaging", "cost": 8000000, "years": 4},
+    {"name": "dilution refrigerator", "cost": 2500000, "years": 8},
+    {"name": "control electronics", "cost": 3000000, "years": 5},
+    {"name": "facility fit-out", "cost": 1500000, "years": 10}
+  ],
+  "opex": {"staff": 1800000, "power_and_cooling": 250000, "helium_and_consumables": 120000, "maintenance_contracts": 300000, "cloud_platform": 200000},
+  "tiers": [
+    {"name": "on-demand", "share": 0.35, "price_per_hour": 6000},
+    {"name": "reserved", "share": 0.45, "price_per_hour": 4000},
+    {"name": "research", "share": 0.20, "price_per_hour": 1500}
+  ]
+}
