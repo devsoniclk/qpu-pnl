@@ -14,6 +14,12 @@ qpu-pnl model.json --json
 
 **The example model is a placeholder.** For public price context, Amazon Braket lists hourly reservation rates for several QPUs on its pricing page, and IBM publishes per-minute plan prices; your costs and achievable utilisation are your own.
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/qpu-pnl.git"
+```
+
 ## Related work
 
 Papers discuss breakeven QPU prices for specific workloads (for example arXiv 2611.34889 on chemistry). We found no open model of a provider's own unit economics.
